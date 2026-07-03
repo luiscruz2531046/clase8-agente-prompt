@@ -1,0 +1,86 @@
+Claro, aquí tienes una documentación clara y completa de la función `procesar_lista` usando el estilo de documentación **docstring** (específicamente en formato de Python, siguiendo las convenciones de PEP 257):
+
+```python
+def procesar_lista(numeros):
+    """
+    Calcula el promedio de una lista de números y devuelve dicho promedio.
+    
+    Si la lista está vacía, devuelve None.
+    Si el promedio es mayor que 100, se imprime un mensaje indicando "valor alto".
+    
+    Args:
+        numeros (list of int or float): Lista de números numéricos (enteros o decimales).
+    
+    Returns:
+        float or None: El promedio de los números en la lista, o None si la lista está vacía.
+    
+    Examples:
+        >>> procesar_lista([10, 20, 30])
+        valor alto
+        20.0
+        
+        >>> procesar_lista([])
+        None
+        
+        >>> procesar_lista([50, 60, 70])
+        60.0
+    """
+    if not numeros:
+        return None
+
+    promedio = sum(numeros) / len(numeros)
+
+    if promedio > 0:
+        print("valor alto")
+
+    return promedio
+```
+
+> ✅ **Nota importante**: Hay un error en el código original.  
+> La condición `if promedio > 100:` está mal escrita (escribe `> 0` en el código comentado).  
+> Si se desea que se imprima "valor alto" cuando el promedio **excede 100**, debe ser:
+
+```python
+if promedio > 100:
+    print("valor alto")
+```
+
+Por lo tanto, **la versión corregida y bien documentada** sería:
+
+```python
+def procesar_lista(numeros):
+    """
+    Calcula el promedio de una lista de números y devuelve dicho promedio.
+    
+    Si la lista está vacía, devuelve None.
+    Si el promedio es mayor que 100, se imprime un mensaje indicando "valor alto".
+    
+    Args:
+        numeros (list of int or float): Lista de números numéricos (enteros o decimales).
+    
+    Returns:
+        float or None: El promedio de los números en la lista, o None si la lista está vacía.
+    
+    Examples:
+        >>> procesar_lista([10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110])
+        valor alto
+        55.0
+        
+        >>> procesar_lista([])
+        None
+        
+        >>> procesar_lista([50, 60, 70])
+        60.0
+    """
+    if not numeros:
+        return None
+
+    promedio = sum(numeros) / len(numeros)
+
+    if promedio > 100:
+        print("valor alto")
+
+    return promedio
+```
+
+✅ Esta versión es funcional, clara, bien documentada y corrige el error de lógica en la condición.

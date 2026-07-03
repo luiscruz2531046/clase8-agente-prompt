@@ -1,0 +1,6 @@
+{
+  "resumen": "La función calcula el promedio de una lista de números y, si este supera 100, imprime un mensaje. Devuelve el promedio o None si la lista está vacía.",
+  "parametros": "numeros: una lista de números (enteros o flotantes).",
+  "retorno": "El promedio de los números en la lista, o None si la lista está vacía.",
+  "advertencias": "La función imprime un mensaje en lugar de retornarlo, lo que puede afectar el flujo de control en contextos donde se requiere solo un valor de retorno. Además, no maneja errores como tipos incompatibles en la lista."
+}
